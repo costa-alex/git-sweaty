@@ -34649,6 +34649,13 @@
       "subtype": "VirtualRide",
       "type": "VirtualRide",
       "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 7,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -70663,6 +70670,15 @@
           "distance": 5571.6,
           "elevation_gain": 56.0,
           "moving_time": 1802.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "21150741160"
+          ],
+          "count": 1,
+          "distance": 12543.5,
+          "elevation_gain": 46.0,
+          "moving_time": 4279.0
         }
       },
       "Swim": {
@@ -72931,7 +72947,7 @@
       }
     }
   },
-  "generated_at": "2026-11-27T23:18:41.968396+00:00",
+  "generated_at": "2026-11-28T22:04:42.795095+00:00",
   "other_bucket": "OtherSports",
   "repo": "costa-alex/git-sweaty",
   "source": "strava",
