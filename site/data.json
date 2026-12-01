@@ -34656,6 +34656,20 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-11-30",
+      "hour": 12,
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-30",
+      "hour": 19,
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -72460,6 +72474,15 @@
           "distance": 42615.2,
           "elevation_gain": 107.0,
           "moving_time": 4517.0
+        },
+        "2026-11-30": {
+          "activity_ids": [
+            "21176505555"
+          ],
+          "count": 1,
+          "distance": 31511.7,
+          "elevation_gain": 223.0,
+          "moving_time": 3190.0
         }
       },
       "Walk": {
@@ -72932,6 +72955,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2591.0
+        },
+        "2026-11-30": {
+          "activity_ids": [
+            "21180834172"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1937.0
         }
       },
       "Workout": {
@@ -72947,7 +72979,7 @@
       }
     }
   },
-  "generated_at": "2026-11-29T22:05:12.192980+00:00",
+  "generated_at": "2026-12-01T05:38:11.850521+00:00",
   "other_bucket": "OtherSports",
   "repo": "costa-alex/git-sweaty",
   "source": "strava",
