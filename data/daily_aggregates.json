@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:07:07.198350+00:00",
+  "generated_at": "2026-12-04T22:24:49.236172+00:00",
   "years": {
     "2012": {
       "Hike": {
@@ -35283,12 +35283,13 @@
         },
         "2026-12-03": {
           "activity_ids": [
-            "21214840667"
+            "21214840667",
+            "21219841165"
           ],
-          "count": 1,
-          "distance": 10906.9,
-          "elevation_gain": 145.0,
-          "moving_time": 2102.0
+          "count": 2,
+          "distance": 22229.9,
+          "elevation_gain": 295.0,
+          "moving_time": 4378.0
         }
       },
       "GravelRide": {
@@ -36671,6 +36672,15 @@
           "distance": 2000.0,
           "elevation_gain": 0.0,
           "moving_time": 2556.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            "21226220845"
+          ],
+          "count": 1,
+          "distance": 1800.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2579.0
         }
       },
       "TrailRun": {
@@ -37847,6 +37857,15 @@
           "distance": 31511.7,
           "elevation_gain": 223.0,
           "moving_time": 3190.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            "21229298652"
+          ],
+          "count": 1,
+          "distance": 27314.9,
+          "elevation_gain": 172.0,
+          "moving_time": 2723.0
         }
       },
       "Walk": {
