@@ -64478,5 +64478,18 @@
     "start_date_local": "2026-12-04T18:32:02Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 46294.1,
+    "elevation_gain": 1435.0,
+    "id": "21248791599",
+    "moving_time": 9323.0,
+    "name": "TrainingPeaks Virtual - Workout: Sandy Bay",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-06T09:15:21Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
