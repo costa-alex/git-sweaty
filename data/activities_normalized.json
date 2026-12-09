@@ -64504,5 +64504,18 @@
     "start_date_local": "2026-12-07T12:45:13Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 70701.1,
+    "elevation_gain": 437.0,
+    "id": "21272115780",
+    "moving_time": 8823.0,
+    "name": "Morning Ride \u2600\ufe0f",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-08T09:05:55Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
