@@ -64608,5 +64608,18 @@
     "start_date_local": "2026-12-15T06:36:02Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21353497494",
+    "moving_time": 2137.0,
+    "name": "Lunch Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-15T12:07:41Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
