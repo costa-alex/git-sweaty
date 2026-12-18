@@ -64660,5 +64660,31 @@
     "start_date_local": "2026-12-17T13:32:10Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 6112.3,
+    "elevation_gain": 56.0,
+    "id": "21385019956",
+    "moving_time": 2101.0,
+    "name": "Easy run with strides \u00b7 35m by LeCoach App",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-18T06:27:18Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 20631.0,
+    "elevation_gain": 404.0,
+    "id": "21387899406",
+    "moving_time": 2260.0,
+    "name": "TrainingPeaks Virtual - Event: North Lake Points Race - TPV Career Mode",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-18T12:30:33Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
