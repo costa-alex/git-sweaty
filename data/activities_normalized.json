@@ -64764,5 +64764,18 @@
     "start_date_local": "2026-12-23T12:48:54Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 75878.5,
+    "elevation_gain": 1039.0,
+    "id": "21454263598",
+    "moving_time": 14288.0,
+    "name": "Morning Gravel Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "GravelRide",
+    "start_date_local": "2026-12-24T08:16:08Z",
+    "type": "GravelRide",
+    "year": 2026
   }
 ]
