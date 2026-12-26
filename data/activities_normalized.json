@@ -64777,5 +64777,18 @@
     "start_date_local": "2026-12-24T08:16:08Z",
     "type": "GravelRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 76185.5,
+    "elevation_gain": 251.0,
+    "id": "21470167906",
+    "moving_time": 7845.0,
+    "name": "TrainingPeaks Virtual - Workout: Polar Bear -3",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-26T07:13:42Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
